@@ -1,8 +1,3 @@
-Bunker Survival Game HTML Code
-Buatkan program html. Buatkan game simulasi bertahan hidup di dalam bunker setelah terjadi nya perang dunia yang menyebabkan mutasi pada hewan dan manusia yang terkena radiasi dari nuklir saat perang terjadi dan pemain menjalani kehidupan dengan pesediaan yang terbatas serta harus menganalisis siapa saja yang setiap hari datang ke depam bunker dan memutuskan apakah orang tersebut diperbolehkan masuk ke dalam bunker, hanya menggunakan satu html dengan judul kei tsukishima
-Berikut adalah program HTML untuk game simulasi bertahan hidup di bunker pasca-perang nuklir, sesuai dengan permintaanmu. Game ini sepenuhnya berjalan dalam satu file HTML.
-
-html
 <!DOCTYPE html>
 <html lang="id">
 <head>
